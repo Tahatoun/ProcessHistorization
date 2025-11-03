@@ -1,0 +1,75 @@
+[
+  {
+    "ContainingType": "TestBackgroundServices.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[TestBackgroundServices.WeatherForecast, TestBackgroundServices, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  },
+  {
+    "ContainingType": "TestBackgroundServices.Controllers.WeatherForecastController",
+    "Method": "AsynchronousRateLoad",
+    "RelativePath": "WeatherForecast/AsynchronousRateLoad",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "TestBackgroundServices.Controllers.WeatherForecastController",
+    "Method": "AsynchronousRateLoad2",
+    "RelativePath": "WeatherForecast/AsynchronousRateLoad2",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "calculationRequest",
+        "Type": "TestBackgroundServices.Services.CalculationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestBackgroundServices.Controllers.WeatherForecastController",
+    "Method": "RateLoad",
+    "RelativePath": "WeatherForecast/RateLoad",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestBackgroundServices.Controllers.WeatherForecastController",
+    "Method": "StockLoad",
+    "RelativePath": "WeatherForecast/StockLoad",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

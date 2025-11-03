@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "l1YQGaAGJbDh4uY/aW6pvrbTHEfu47Lc/vAxMaQaQRI=",
+  "Source": "TestBackgroundServices",
+  "BasePath": "_content/TestBackgroundServices",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
